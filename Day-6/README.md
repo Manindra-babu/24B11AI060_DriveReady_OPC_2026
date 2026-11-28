@@ -16,9 +16,10 @@
 Up through Day 5, a single agent handled everything in an unconstrained ReAct loop. In **Day 6**, we introduce **Workflows and LangGraph**:
 - **Workflows vs. Agents:** A workflow fixes the path in code (like a train on tracks), whereas an agent dynamically chooses its actions at runtime (like an auto-rickshaw navigating traffic). Real production systems combine both: a **predictable workflow on the outside** with **specialized agents on the inside**.
 - **Planning Techniques:** Understanding Chain-of-Thought (CoT), ReAct (Think-Act-Observe-Repeat), and Plan-and-Execute architectures.
-- **Two Complete Systems Built in `task.py`:**
+- **Two Complete Systems Built in `task.ipynb` (and `task.py`):**
   1. **Cyclic Tool-Calling Graph:** Built using LangGraph prebuilt primitives (`ToolNode` and `tools_condition`), integrating a free public Wikipedia research tool and bakery tools.
   2. **Hierarchical Multi-Agent Router Workflow:** A structured workflow that classifies user intent via Pydantic (`Literal["order", "faq", "other"]`) and conditionally routes requests to dedicated, specialized sub-agents (`faq_agent` vs. `order_agent`).
+- **Interactive Jupyter Notebook (`task.ipynb`):** Complete, runnable notebook with executed cell outputs, rich step-by-step markdown explanations, Mermaid-styled state diagrams, and streaming traces.
 - **Real-Time Streaming:** Demonstrating `stream_mode="updates"` to inspect the execution trajectory and intent classification step-by-step.
 
 ---
