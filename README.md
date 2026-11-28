@@ -2,7 +2,7 @@
 
 **Student Name:** Manindra Babu  
 **Roll Number:** 24B11AI060  
-**Program:** DriveReady OPC 2026 · AI Agents Workshop (Level 2: Single Agent)  
+**Program:** DriveReady OPC 2026 · AI Agents Workshop (Level 3: Multi-Agent Systems)  
 
 ---
 
@@ -22,9 +22,12 @@
 ├── Day-4/
 │   ├── task.py
 │   └── README.md
-└── Day-5/
+├── Day-5/
+│   ├── task.py
+│   ├── The_Clockmaker_of_Silverfall.pdf
+│   └── README.md
+└── Day-6/
     ├── task.py
-    ├── The_Clockmaker_of_Silverfall.pdf
     └── README.md
 ```
 
@@ -39,6 +42,7 @@
 | **Day-3** | Your First Agent: What an Agent Is, and LangChain | ✅ Completed |
 | **Day-4** | Tools, Structured Output, and Google Sheets | ✅ Completed |
 | **Day-5** | Memory and RAG: An Agent That Remembers and Looks Things Up | ✅ Completed |
+| **Day-6** | Workflows, Planning, and LangGraph | ✅ Completed |
 
 ---
 
@@ -68,3 +72,8 @@
 - **Focus:** Three kinds of memory (conversation, customer, knowledge base), PDF document ingestion via PyMuPDF (`fitz`), chunking with overlap, dense vector embeddings via `sentence-transformers/all-MiniLM-L6-v2` (384 dimensions), vector database indexing (ChromaDB & normalized cosine inner-product index), retrieval-augmented generation (RAG) with strict anti-hallucination guardrails, standalone PDF document (`The_Clockmaker_of_Silverfall.pdf`), and multi-turn thread memory isolation using LangGraph `InMemorySaver` with `thread_id`. Single agent Level 2 sign-off with 100% test pass rate.
 - **Model:** Groq (`openai/gpt-oss-120b`) / Gemini (`gemini-3.5-flash`) via LangChain (`langchain.agents.create_agent`).
 - Detailed code and documentation: [`Day-5/`](./Day-5/)
+
+### Day-6: Workflows, Planning, and LangGraph
+- **Focus:** Level 3 Multi-Agent foundations: Workflows vs Agents (train on tracks vs auto-rickshaw), planning techniques (CoT, ReAct, Plan-and-Execute), cyclic tool-calling graph (`ToolNode` and `tools_condition`), free Wikipedia research tool integration (zero API key required), and hierarchical multi-agent router workflow with specialized `faq_agent` and `order_agent` sub-agents using `StateGraph` and `add_conditional_edges`. Full streaming verification with 100% pass rate.
+- **Model:** Groq (`openai/gpt-oss-120b`) / Gemini (`gemini-3.5-flash`) via LangGraph (`StateGraph`).
+- Detailed code and documentation: [`Day-6/`](./Day-6/)
