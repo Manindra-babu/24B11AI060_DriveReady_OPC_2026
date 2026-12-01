@@ -30,14 +30,24 @@
 │   ├── task.ipynb
 │   ├── task.py
 │   └── README.md
-└── Day-7/
+├── Day-7/
+│   ├── app.py
+│   ├── graph.py
+│   ├── tools.py
+│   ├── task.py
+│   ├── task.ipynb
+│   ├── tests/
+│   │   └── test.csv
+│   ├── data/
+│   │   └── orders.csv
+│   └── README.md
+└── Day-8/
     ├── app.py
-    ├── graph.py
+    ├── team.py
+    ├── agents.py
     ├── tools.py
     ├── task.py
     ├── task.ipynb
-    ├── tests/
-    │   └── test.csv
     ├── data/
     │   └── orders.csv
     └── README.md
@@ -56,6 +66,7 @@
 | **Day-5** | Memory and RAG: An Agent That Remembers and Looks Things Up | ✅ Completed |
 | **Day-6** | Workflows, Planning, and LangGraph | ✅ Completed |
 | **Day-7** | VS Code, Hand-offs and Owner Approval | ✅ Completed |
+| **Day-8** | An AI Workforce with a Supervisor (GreenLeaf Urban Plant & Terrarium Studio) | ✅ Completed |
 
 ---
 
@@ -95,3 +106,8 @@
 - **Focus:** Transitioning to modular project architecture in VS Code, role splitting (Sales & Support vs Operations), typed state hand-off baton using Pydantic (`Order`), human-in-the-loop governance using LangGraph `interrupt()` and `Command(resume=...)` ("no order saved without owner approval"), checkpointing with `InMemorySaver`, and analyzing double-execution side-effect bugs in the "Break It on Purpose" experiment. 100% test pass rate.
 - **Model:** Groq (`openai/gpt-oss-120b`) / Gemini (`gemini-2.5-flash`) via LangGraph (`StateGraph`).
 - Detailed code and documentation: [`Day-7/`](./Day-7/)
+
+### Day-8: An AI Workforce with a Supervisor
+- **Focus:** Level 3 Multi-Agent Sign-off built for a custom business (**GreenLeaf Urban Plant & Terrarium Studio**): Role Cards (Marketing, Sales & Support, Operations), Shared-State Contract (`TeamState` with one-writer-per-key), hybrid Supervisor routing (deterministic code rules first, LLM `Literal` structured judgement second), mandatory `owner_approval` interrupt gate, `GraphRecursionError` safety fuse ("Break It on Purpose"), and persistent audit logging (`team.log`).
+- **Model:** Groq (`openai/gpt-oss-120b`) / Gemini (`gemini-2.5-flash`) via LangGraph (`StateGraph`).
+- Detailed code and documentation: [`Day-8/`](./Day-8/)

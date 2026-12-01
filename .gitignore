@@ -3,5 +3,8 @@
 __pycache__/
 *.pyc
 *.zip
+*.log
+team.log
 data/chroma/
+Day-8/data/chroma/
 credentials.json
